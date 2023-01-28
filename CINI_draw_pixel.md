@@ -1,4 +1,4 @@
-void CINI_draw_pixel(SDL_Renderer* renderer, int x, int y, char* color)
+`void CINI_draw_pixel(SDL_Renderer* renderer, int x, int y, char* color);`
 
 Place a pixel at position (x,y)
 
